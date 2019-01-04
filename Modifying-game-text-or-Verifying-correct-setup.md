@@ -27,7 +27,7 @@ This guide walks you through either modifying the game text or verifying that yo
 11. Replace the SCENE00.CPK in the DATA0 folder with the new SCENE00.CPK
 12. Add the files in DATA0 into a **new** CPK in CpkFileBuilder and set them all to `Tries file compression: False`. This is all done for you if you use my sg-hrdarling-DATA0.cpkproj
 13. Build the CPK with the following options
-![File Mode: ID+Filename, Data Alignment: 2048, CRC Information: True](https://i.imgur.com/A20GB9z.png)
+![File Mode: ID+Filename, Data Alignment: 2048, CRC Information: True](https://i.imgur.com/A20GB9z.png "File Mode: ID+Filename, Data Alignment: 2048, CRC Information: True")
 14. Open the game iso with UMDgen, navigate to `PSP_GAME/USRDIR`, and delete DATA0.CPK
 15. Add your new DATA0.CPK in its place
 16. (optional) Go to the UMD Properties tab and click "Optimize" to reduce unused space in the ISO
