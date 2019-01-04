@@ -20,10 +20,10 @@ This guide walks you through either modifying the game text or verifying that yo
 
 ## Common route 2
 7. Copy the contents of patch-data into patch-data-merged
-8. Merge the BIN files that aren't in patch-data from original-data into patch-data-merged. (You will be copying the BIN files 1, 2, 4, 5, 8, 9, 10, 11, and 12 from original-data into patch-data-merged)
+8. Merge the BIN files that aren't in patch-data from original-data into patch-data-merged. (You will be copying the BIN files 1, 2, 4, 5, 8, 9, 10, 11, and 12 from original-data into patch-data-merged "File Mode: ID Only, Data Alignment: 2048, CRC Information: True")
 9. Add the files in patch-data-merged into a new CPK in CpkFileBuilder and set them all to `Tries file compression: True`. This is all done for you if you use my sg-hrdarling-SCENE00-data-merged.cpkproj
 10. Build the CPK with the following options. Make sure you actually set the CPK File Path as well, or else it will either say that you don't have disk space or will end up somewhere weird
-![File Mode: ID Only, Data Alignment: 2048, CRC Information: True](https://i.imgur.com/kaX1juo.png)
+![File Mode: ID Only, Data Alignment: 2048, CRC Information: True](https://i.imgur.com/kaX1juo.png "File Mode: ID Only, Data Alignment: 2048, CRC Information: True")
 11. Replace the SCENE00.CPK in the DATA0 folder with the new SCENE00.CPK
 12. Add the files in DATA0 into a **new** CPK in CpkFileBuilder and set them all to `Tries file compression: False`. This is all done for you if you use my sg-hrdarling-DATA0.cpkproj
 13. Build the CPK with the following options
