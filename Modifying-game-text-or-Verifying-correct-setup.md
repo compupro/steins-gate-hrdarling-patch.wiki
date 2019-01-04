@@ -4,7 +4,7 @@ This guide walks you through either modifying the game text or verifying that yo
 1. Run topographer.run. If a folder called atlas-scripts wasn't there, it will create it. It will put a bunch of Atlas scripts inside containing the scripts with the original Japanese. If the text files 1, 2, 4, 5, 8, 9, 10, 11, and 12 are missing, that is normal. They do not contain editable text
     * If you're on Windows, you may need to run it through msys
 2. If every line of text in the Atlas scripts are separated by a new line, run util_carriage_return_buster.py and it will replace instances of `\r\r\n` (CRCRLF) with `\r\n` (CRLF).
-3. Go to "Verifying correct setup route" or "Modifying game text route" depending on what you're doing
+Go to "Verifying correct setup route" or "Modifying game text route" depending on what you're doing
 
 ## Verifying correct setup route
 2. Run atlas-compile.bat
