@@ -10,4 +10,5 @@ Before you start modifying the game, you will need to set up your working direct
 5. Make two empty folders in the working directory: `original-data` and `patch-data-merged`
 6. Compile topographer by running `make all` in the command line in the working directory
     * **If you're on Windows and using MinGW:** Use msys as your command line! The makefile is written for a bash-like system, so just using Powershell or CMD will not work.
+
 Once that is complete, your working directory is set up.
