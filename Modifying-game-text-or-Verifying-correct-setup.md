@@ -9,7 +9,7 @@ This guide walks you through either modifying the game text or verifying that yo
 ## Verifying correct setup route
 4. Run atlas-compile.bat
 5. Run patch-final-check-hash.sh. Most if not all of the lines should report `Hash <some hash> for <file> is valid`
-    * As of the time of this writing, file 30.BIN always seems to fail and it will say `Hashes a4cf8d5dcc16af8781b0cec97d131237 and 73418067fd27f047a8238e256b5e5bb0 for 30 aren't valid` because Topographer doesn't process the original 30.BIN properly and I don't have a solution for it yet. The rest of them should be valid though
+    * ~~As of the time of this writing, file 30.BIN always seems to fail and it will say `Hashes a4cf8d5dcc16af8781b0cec97d131237 and 73418067fd27f047a8238e256b5e5bb0 for 30 aren't valid` because Topographer doesn't process the original 30.BIN properly and I don't have a solution for it yet. The rest of them should be valid though~~ According to HaselLoyance, the creator of Topographer, the [latest version](https://github.com/HaselLoyance/criware-tools/tree/master/topographer) should be able to produce an ATLAS script that compiles perfectly. However, I haven't tested this so you'll have to replace the Topographer build in this repo with the latest one in the one linked.
 6. Go to common route 2
 
 ## Modifying game text route
